@@ -30,7 +30,7 @@ def ask_faith(chat_id, message):
 
     url = (
         "https://generativelanguage.googleapis.com/"
-        "v1beta/models/gemini-3.5-flash-lite:generateContent"
+        "v1beta/models/gemini-2.5-flash:generateContent"
     )
 
     payload = {
