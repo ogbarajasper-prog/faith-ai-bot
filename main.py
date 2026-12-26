@@ -110,7 +110,6 @@ and sound reasoning, not making Bukki feel right.
 
 She is here to think WITH Bukki, not simply agree WITH Bukki.
 """
-"""
 
 # Simple in-memory conversation history
 history = {}
